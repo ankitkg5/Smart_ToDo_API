@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+pymongo
+python-dotenv
+bcrypt
+python-jose[cryptography]
+pydantic
+pydantic-settings
