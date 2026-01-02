@@ -57,7 +57,7 @@ Smart_ToDo_API/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/ankitkg5/Smart_ToDo_API
 cd Smart_ToDo_API
 ```
 
